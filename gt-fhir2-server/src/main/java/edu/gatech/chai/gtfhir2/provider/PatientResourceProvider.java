@@ -131,7 +131,7 @@ private int preferredPageSize = 30;
 		/*
 		 * Create parameter map, which will be used later to construct
 		 * predicate. The predicate construction should depend on the DB schema.
-		 * Therefore, we should let our mpper to do any necessary mapping on the
+		 * Therefore, we should let our mapper to do any necessary mapping on the
 		 * parameter(s). If the FHIR parameter is not mappable, the mapper should
 		 * return null, which will be skipped when predicate is constructed.
 		 */
