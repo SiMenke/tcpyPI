@@ -19,7 +19,7 @@ package edu.gatech.chai.smart.jpa.entity;
 import java.io.Serializable;
 import javax.persistence.*;
 
-import edu.gatech.chai.omopv5.jpa.entity.BaseEntity;
+import edu.gatech.chai.omopv5.model.entity.BaseEntity;
 
 
 /**

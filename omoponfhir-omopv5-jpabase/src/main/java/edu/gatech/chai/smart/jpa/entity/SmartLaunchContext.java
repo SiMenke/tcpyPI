@@ -21,7 +21,7 @@ import javax.persistence.*;
 
 import org.json.JSONObject;
 
-import edu.gatech.chai.omopv5.jpa.entity.BaseEntity;
+import edu.gatech.chai.omopv5.model.entity.BaseEntity;
 
 import java.sql.Timestamp;
 import java.util.ArrayList;

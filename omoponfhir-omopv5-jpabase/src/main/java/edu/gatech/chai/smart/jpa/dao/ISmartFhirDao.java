@@ -19,7 +19,7 @@
  */
 package edu.gatech.chai.smart.jpa.dao;
 
-import edu.gatech.chai.omopv5.jpa.entity.BaseEntity;
+import edu.gatech.chai.omopv5.model.entity.BaseEntity;
 
 /**
  * @author MC142
