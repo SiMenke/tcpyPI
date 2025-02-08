@@ -1,20 +1,14 @@
 package edu.gatech.chai.omopv5.jpa.dao;
 
-import javax.persistence.EntityManager;
-import javax.persistence.PersistenceContext;
-
 import org.springframework.stereotype.Repository;
 
 import edu.gatech.chai.omopv5.jpa.entity.CareSite;
 
 @Repository
-public class CareSiteDao implements IDao<CareSite> {
-	@PersistenceContext
-	   private EntityManager em;
-	
+public class CareSiteDao extends BaseEntityDao<CareSite> {
 	@Override
 	public void add(CareSite baseEntity) {
-		em.persist(baseEntity);
+		getEntityManager().persist(baseEntity);
 	}
 
 	@Override
@@ -25,12 +19,17 @@ public class CareSiteDao implements IDao<CareSite> {
 
 	@Override
 	public CareSite findById(Long id) {
-		return em.find(CareSite.class, id);
+		return getEntityManager().find(CareSite.class, id);
 	}
 
 	@Override
 	public void delete(Long id) {
 		// TODO Auto-generated method stub
 		
+	}
+
+	@Override
+	public void merge(CareSite baseEntity) {
+		getEntityManager().merge(baseEntity);
 	}
 }
